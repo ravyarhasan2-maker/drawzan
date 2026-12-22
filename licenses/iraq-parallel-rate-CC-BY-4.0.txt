@@ -1,0 +1,6 @@
+Market dollar history (Erbil, Baghdad, Basra) bundled in data/market-history.js and the daily fallback rate:
+Khalid, H. (2026) Iraq parallel-market exchange rate: a daily USD/IQD series [Dataset].
+https://github.com/HusseinKh90/Iraq-parallel-exchange-rate
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Changes: values converted to IQD per 100 USD, closing values only.
+Live market rates are read from public Telegram channel pages (t.me/s/dollar_price, t.me/s/dollariraqi, t.me/s/iqborsa); the numbers are shown with the channel named as the source.
