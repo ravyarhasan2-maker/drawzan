@@ -1,0 +1,12 @@
+{
+  "versionCode": 22,
+  "versionName": "2.2.0",
+  "page": "https://ravyarhasan2-maker.github.io/drawzan/",
+  "windows": "https://github.com/ravyarhasan2-maker/drawzan/releases/latest/download/Drawzan-Windows.exe",
+  "android": "https://github.com/ravyarhasan2-maker/drawzan/releases/latest/download/Drawzan-Android.apk",
+  "notes": {
+    "ckb": "ئەپەکە خۆی ئاگادارت دەکاتەوە کاتێک وەشانی نوێ دێت.",
+    "ar": "يخبرك التطبيق بنفسه عند صدور إصدار جديد.",
+    "en": "The app now tells you when a new version is out."
+  }
+}
